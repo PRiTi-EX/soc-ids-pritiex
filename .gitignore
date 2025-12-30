@@ -1,0 +1,4 @@
+alert_log.txt
+report.txt
+*.log
+*.csv
